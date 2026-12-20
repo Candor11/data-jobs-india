@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+data/posts_raw.csv
+data/check_by_hand.csv
