@@ -1,16 +1,16 @@
 skill,percent_of_posts
-Communication,66.7
-SQL,55.0
-Python,48.3
-Statistics,28.3
-Machine learning,24.2
-Generative AI,23.3
-Power BI,20.0
-Tableau,15.8
-Looker,10.8
-Excel,10.8
-Snowflake,10.0
-A/B testing,5.8
+Communication,65.5
+SQL,55.5
+Python,48.7
+Statistics,27.7
+Machine learning,24.4
+Generative AI,22.7
+Power BI,20.2
+Tableau,16.0
+Looker,10.9
+Excel,10.9
+Snowflake,9.2
+A/B testing,5.9
 dbt,5.0
 BigQuery,5.0
 R,4.2
